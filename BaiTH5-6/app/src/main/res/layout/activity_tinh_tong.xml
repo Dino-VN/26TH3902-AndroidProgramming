@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/edtA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/so_a"
+            android:inputType="numberSigned" />
+
+        <EditText
+            android:id="@+id/edtB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/so_b"
+            android:inputType="numberSigned" />
+
+        <Button
+            android:id="@+id/btnTinhTong"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:onClick="xuLyCong"
+            android:text="@string/tinh_tong" />
+
+        <TextView
+            android:id="@+id/txtKetQua"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:freezesText="true"
+            android:hint="@string/ket_qua"
+            android:textSize="18sp" />
+    </LinearLayout>
+</LinearLayout>
