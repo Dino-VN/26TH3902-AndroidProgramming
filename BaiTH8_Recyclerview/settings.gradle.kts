@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BaiTH7"
+rootProject.name = "BaiTH8_Recyclerview"
 include(":app")
