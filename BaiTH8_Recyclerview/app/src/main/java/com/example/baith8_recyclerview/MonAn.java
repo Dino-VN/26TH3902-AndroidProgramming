@@ -1,0 +1,1 @@
+package com.example.baith8_recyclerview; public class MonAn { String ten,moTa; int hinhAnh; MonAn(String t,String m,int h){ten=t;moTa=m;hinhAnh=h;} }
